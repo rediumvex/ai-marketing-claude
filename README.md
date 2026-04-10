@@ -1,4 +1,5 @@
 # AI Marketing Toolkit for Claude Code
+<img width="1279" height="635" alt="telegram-cloud-document-4-5965526453918374196" src="https://github.com/user-attachments/assets/37f86147-2f64-4a70-b455-18a898a237af" />
 
 [![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](LICENSE)
 [![Claude Code](https://img.shields.io/badge/Claude%20Code-ready-8A63D2.svg)](https://claude.com/claude-code)
